@@ -1490,7 +1490,7 @@ files = [
 ]
 
 [[package]]
-name = "pyautogen"
+name = "ag2"
 version = "0.3.1"
 requires_python = "<3.13,>=3.8"
 summary = "A programming framework for agentic AI"
@@ -1508,8 +1508,8 @@ dependencies = [
     "tiktoken",
 ]
 files = [
-    {file = "pyautogen-0.3.1-py3-none-any.whl", hash = "sha256:05c11eb2a370ff11a9b5a3138fb0fec0b99e6b8281642badd554420301654f7b"},
-    {file = "pyautogen-0.3.1.tar.gz", hash = "sha256:14f6b0560d3d46c97092cc024585c23742611e136f001d2d1194630adfd94263"},
+    {file = "ag2-0.3.1-py3-none-any.whl", hash = "sha256:05c11eb2a370ff11a9b5a3138fb0fec0b99e6b8281642badd554420301654f7b"},
+    {file = "ag2-0.3.1.tar.gz", hash = "sha256:14f6b0560d3d46c97092cc024585c23742611e136f001d2d1194630adfd94263"},
 ]
 
 [[package]]
